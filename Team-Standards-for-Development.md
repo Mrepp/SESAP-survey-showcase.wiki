@@ -1,6 +1,6 @@
 A concise summary of the most important working rules for your team, especially as they apply to development. Should cover:
 
-- **Team Communication Standards** - Concise summary of 461 policy. Update if necessary.
+- **Team Communication Standards** - Asynchronous first, regular check-ins via Zoom with our sponsor. Discord for team communication.
 
 - **Coding Standards** - Language/style guides, linting, formatting, comments, etc.
 
