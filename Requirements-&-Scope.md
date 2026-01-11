@@ -21,3 +21,11 @@ Impact: Users won't trust the product
 Mitigation: Start with algorithmic, standard scoring and then add ML elements
 
 Add links
+
+**Functional Requirements**
+
+Functional Area 1: Transcript Processing Pipeline
+Handles raw transcript input, validation, and initial data preparation
+* Accept plain text (.txt) transcript uploads from local computer
+* Pull transcripts from /data/raw_transcripts/ repository
+* Collect required metadata (interviewId, date, format, interviewer name)
