@@ -8,7 +8,6 @@ What are the functional requirements of your project? What are the non-functiona
 
 What are the user stories in your project?
  
-Ex. As a beginner hiker, I want recommendations that match my fitness level so I can hike safely. (For a hiking recommendation app)
 
 What are key metrics needed for your finished project?
 
@@ -22,10 +21,21 @@ Mitigation: Start with algorithmic, standard scoring and then add ML elements
 
 Add links
 
-**Functional Requirements**
+**Functional Requirements Overview**
 
-Functional Area 1: Transcript Processing Pipeline
-Handles raw transcript input, validation, and initial data preparation
-* Accept plain text (.txt) transcript uploads from local computer
-* Pull transcripts from /data/raw_transcripts/ repository
-* Collect required metadata (interviewId, date, format, interviewer name)
+* Transcript Processing Pipeline - handles raw transcript input, validation, and initial data preparation
+  * Accept plain text (.txt) transcript uploads from local computer
+  * Pull transcripts from /data/raw_transcripts/ repository
+  * Collect required metadata (interviewId, date, format, interviewer name)
+
+* LLM Analysis Service - manages all AI-powered analysis via OpenRouter API
+  * Integrate with OpenRouter API for LLM requests
+  * Include SESAP mission and EECS context in all prompts
+  * Provide JSON schema with predefined enums to LLM
+  * Extract 3-10 key summaries (150-300 words each) with categories and titles
+  * Extract chronological timeline events (50-200 words) with timeframe classification and sentiment
+  * Identify 5-15 themes with titles, descriptions, frequency counts, impact scores (1-10), actionable flags
+  * Extract 5-25 notable quotes verbatim with context (2-3 sentences), tags, sentiment, significance levels
+  * Cross-link themes with related quote IDs and vice versa
+  * Synthesize 3-5 improvement areas with descriptions, priority, stakeholders, 2-5 action items each
+  * Validate LLM output against JSON schema
