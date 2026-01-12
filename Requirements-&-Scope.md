@@ -3,11 +3,7 @@
 The SESAP website will allow EECS faculty to understand what they are doing well to support students from underserved communities and what they can do to improve. Data visualizations will allow users to see trends in student narratives and to better understand the students going through the EECS programs.
 Any truly dynamic content is beyond the scope of the project as the project is currently a static generated site. However, it is built to enable a later transition to a full stack should that be desired.
 
-**Links**
-
 [Requirements Document](https://drive.google.com/file/d/1m6_30FjAPMuIa_j5GcLcLZNJMStliZ0i/view?usp=share_link)
-
-[Design Document](https://docs.google.com/document/d/1J9hchz2RrAbYgzgHuDJQqsyREMks9vHuBulBDVhIXsw/edit?usp=share_link)
 
 **Functional Requirements**
 
