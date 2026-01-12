@@ -1,25 +1,13 @@
-Your key project requirements in condensed form. Include any important user stories, features or detailed specifications, metrics (e.g., responsiveness, reliability, projected number of users), project risks, plus links to important resources (Requirements Doc). Keeps the project feasible and ties testing back to intent.
-
 **Project Scope**
 
-What aspects of the problem does your project solve? What components of your project are being created that apply to the problem? What is currently out of scope but could be added beyond the base product?
+The SESAP website will allow EECS faculty to understand what they are doing well to support students from underserved communities and what they can do to improve. Data visualizations will allow users to see trends in student narratives and to better understand the students going through the EECS programs.
+Any truly dynamic content is beyond the scope of the project as the project is currently a static generated site. However, it is built to enable a later transition to a full stack should that be desired.
 
-What are the functional requirements of your project? What are the non-functional requirements of your project?
+**Links**
 
-What are the user stories in your project?
- 
+[Requirements Document](https://drive.google.com/file/d/1m6_30FjAPMuIa_j5GcLcLZNJMStliZ0i/view?usp=share_link)
 
-What are key metrics needed for your finished project?
-
-Ex. Performance | Page load time >2 seconds
-
-What are the risks of your project?
-
-Ex. Inaccurate ML Recommendations
-Impact: Users won't trust the product
-Mitigation: Start with algorithmic, standard scoring and then add ML elements
-
-Add links
+[Design Document](https://docs.google.com/document/d/1J9hchz2RrAbYgzgHuDJQqsyREMks9vHuBulBDVhIXsw/edit?usp=share_link)
 
 **Functional Requirements**
 
