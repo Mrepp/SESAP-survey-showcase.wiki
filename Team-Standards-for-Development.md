@@ -3,12 +3,11 @@ A concise summary of the most important working rules for your team, especially 
 - **Team Communication Standards** - Asynchronous first, regular check-ins via Zoom with our sponsor. Discord for team communication.
 
 - **Coding Standards** - Language/style guides, linting, formatting, comments, etc.
+    - Languages: Python, JavaScript
 
     - Add language/style guides, linting, formatting, commit style.
 
     - What are the language and framework standards?
-
-    - Are there any database standards?
 
     - What kind of style do you use? Ex. Airbnb JavaScript Style Guide
 
@@ -26,6 +25,6 @@ A concise summary of the most important working rules for your team, especially 
 
 - **Branching & Release** - Git flow, versioning, tagging, release checklist.
 
-- **Coding Review** - When and how is code reviewed, using pull-requests, formal review sessions, pair-programming, etc.
+- **Coding Review** - Code is reviewed via pull requests
 
 - **CI/CD** - Policy and pipeline overview, who builds what and when, what runs where.
