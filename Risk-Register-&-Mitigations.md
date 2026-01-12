@@ -1,0 +1,15 @@
+| Risk Category | Specific Risk | Severity | Likelihood | Impact on Project | Mitigation Strategy |
+| -------- | ------- | -------- | ------- | -------- | ------- |
+| Data Accuracy | LLM-generated summaries may contain inaccuracies or misrepresentations | High | Medium | Could damage credibility and misrepresent interviewee perspectives | Mandatory human review process by EECS staff before publication |
+| Content Sensitivity | Interview content may contain sensitive personal information | High | Low | Privacy violations, legal issues, reputational damage | No public user submissions without review |
+| Performance | Cold starts and slow loading times (existing system limitation) | Medium | High | Poor user experience, reduced engagement | Static site generation eliminates server cold starts; CDN delivery ensures fast global access |
+| Technical | Build pipeline failures | Medium | Low | Content doesn't publish; Site becomes stale | Automated testing in CI/CD; Build status notifications; Rollback capabilities |
+| User Experience | Non-technical users are the primary contact with the transcription process. | Medium | Medium | Limits administrative EECS engagement | Simple web interface for transcript submission; Clear documentation and training |
+| Security | User authentication vulnerabilities | High | Low | Eliminated - no user login system needed | Static site architecture removes attack surface; No database, no user accounts, no session management |
+| Security | Content injection or unauthorized modifications | Low | Low | Malicious content published to site | GitHub-based workflow requires repository access |
+| Content Moderation | Inappropriate or policy-violating content (eliminated in new design) | Low | N/A | Eliminated - EECS involvement ensures quality control | All content reviewed by EECS before publication; No public submission without oversight |
+| Operational | System maintenance burden and costs (existing system limitation) | Medium | High | Budget constraints, sustainability issues | Zero hosting costs via GitHub Pages; No server maintenance required; Automated deployment pipeline |
+| Operational | Difficulty updating published content | Medium | Medium | Outdated information remains live; Slow response to corrections | Easy content updates through GitHub; Automated rebuild and deployment on push |
+| Scalability | System cannot handle growing interview archive | Low | Medium | Site becomes slow or unwieldy as content grows | Static sites scale efficiently |
+| Technical | Static sites cannot support user comments, real-time updates, or interactive features common in full-stack applications | Medium | High | Reduces possible engagement | Accept limitation as intentional trade-off to focus on more useful visualizations; Design architecture to allow future full-stack transition |
+| Technical | Entire system relies on GitHub Pages availability and policies | Medium | High | Possible limitations as the interview collection scale. | Design with competitors in mind (Netlify, Vercel). |
