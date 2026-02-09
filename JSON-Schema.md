@@ -1,4 +1,4 @@
-# # Initial Version
+# Initial Version
 
 ```json
 {
