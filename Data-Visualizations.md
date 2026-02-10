@@ -13,3 +13,4 @@
 # World Map
 Depending on what information is given in interviews, I would like to include a world showing where students are from (data would be anonymized on the map).
 * Will likely use D3, unless we come across something that caters specifically to this type of data visualization
+* Status: Not yet started
