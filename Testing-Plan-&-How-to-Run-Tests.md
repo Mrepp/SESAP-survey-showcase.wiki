@@ -12,6 +12,7 @@
 **Testing will largely be built out during spring term.**
 
 ---
+TODO:
 
 What you test (unit, integration, manual checks), test data, and how to run everything. Makes quality visible and repeatable, and turns requirements into checks.
 
