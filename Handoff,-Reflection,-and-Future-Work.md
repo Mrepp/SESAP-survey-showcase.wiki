@@ -1,3 +1,5 @@
+Spring term TODO:
+
 Limits of the current build, “if we had two more weeks,” and tips for the next team. Shows thoughtful reflection and sets up continuity.
 
 What are some environment requirements?
