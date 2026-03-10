@@ -1,30 +1,42 @@
-A concise summary of the most important working rules for your team, especially as they apply to development. Should cover:
-
 - **Team Communication Standards** - Asynchronous first, regular check-ins via Zoom with our sponsor. Discord for team communication.
 
-- **Coding Standards** - Language/style guides, linting, formatting, comments, etc.
+- **Coding Standards** -
     - Languages: Python, JavaScript
 
-    - Add language/style guides, linting, formatting, commit style.
+    - Frontend Framework: Next.js
 
-    - What are the language and framework standards?
+    - Component Library: Chakra UI
 
-    - What kind of style do you use? Ex. Airbnb JavaScript Style Guide
+    - Linting included in CI pipeline
 
-    - What kind of formatting rules do you have?
+- **Testing Plan & How to Run Tests** - 
+    - Vitest used for unit testing in CI pipeline
 
-    - What kind of linting rules do you use?
+- **Branching & Release** -
 
-    - What kind of Git standards do you have?
-
-    - What is included in pull requests?
-
-    - What kind of testing standards do you use?
-
-- **Testing Plan & How to Run Tests** - What you test (unit, integration, manual checks), test data, and how to run everything.
-
-- **Branching & Release** - Git flow, versioning, tagging, release checklist.
+    - **`main`** — Production. Deploys automatically. Merge PRs here for releases.
+    - **`staging`** — Staging. Deploys automatically. Push here to test changes live.
+    - **Feature branches** — Create off `staging`, open PRs back to `main` when ready.
 
 - **Coding Review** - Code is reviewed via pull requests
 
-- **CI/CD** - Policy and pipeline overview, who builds what and when, what runs where.
+### CI/CD
+
+Deployments are fully automated via GitHub Actions. **Push your code to the right branch and it deploys.**
+
+| Branch      | Environment | Trigger     |
+|-------------|-------------|-------------|
+| `staging`  | **Staging** | Push        |
+| `main`      | **Production** | Push     |
+
+**Workflow:**
+
+1. Push or merge to `staging` → deploys all 4 workers to **staging**
+2. Push or merge to `main` → deploys all 4 workers to **production**
+3. PRs to `main` → runs CI (lint, typecheck, test, build) but does **not** deploy
+
+The deploy pipeline ([.github/workflows/deploy.yml](.github/workflows/deploy.yml)):
+- Builds shared packages (`@sesap/types`, `@sesap/shared`) first
+- Generates `wrangler.toml` from each worker's `wrangler.example.toml` template
+- Injects secrets (KV IDs, R2 bucket, API tokens) via environment variables
+- Deploys all 4 workers in parallel using `cloudflare/wrangler-action`
