@@ -23,7 +23,11 @@
 * Shows frequency of themes, with larger bubbles representing more frequent themes
 * Status: Complete
 
-# Timeline
+# Major Doughnut Chart
+* Uses Chart.js with react-chartjs-2 package ([reference](https://react-chartjs-2.js.org))
+* Shows the distribution of majors across all interviews.
+* Status: Complete
 
+# Timeline
 * Timeline aggregated across all interviews.
 * Status: Complete
