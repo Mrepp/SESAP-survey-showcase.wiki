@@ -16,7 +16,7 @@
 # Correlation Heat Map
 * Created with Observable Plot ([reference](https://observablehq.com/@observablehq/plot-correlation-heatmap))
 * Appears as a grid and shows the correlation between themes and identities
-* Status: Needs integration
+* Status: Complete
 
 # Bubble Chart
 * Created with D3 ([reference](https://observablehq.com/@d3/bubble-chart/2))
